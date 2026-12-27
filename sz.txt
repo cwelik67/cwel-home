@@ -5,7 +5,7 @@ c:PJ 406;MD;MB;LV https://antlerpaw.github.io/puppygirl-vs-jelenie/
 c:AM NW;MB;LV https://antlerpaw.github.io/aura-monster/
 c:SB P1;45;UI;MB;LV https://antlerpaw.github.io/skyblock/
 c:BW MB;PC;LV https://antlerpaw.github.io/bedwars/
-c~PC V=0.8.0;1/1;LV https://antlerpaw.github.io/pawcraft/
+c~PC V=0.10.1;1/1;LV https://antlerpaw.github.io/pawcraft/
 c:PR 4;MD;LV https://antlerpaw.github.io/paw-rhythm/
 c~TO PI;LV https://antlerpaw.github.io/templeos-paw/
 c:PN 85;V=0.3.0;T=269/269

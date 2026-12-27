@@ -18,7 +18,7 @@ python3 -m http.server 8000
 
 Games, all playable in the browser:
 
-- [Snake 3D](https://antlerpaw.github.io/snake-3d/) - 11,100 / 100,000 handcrafted modes ([repo](https://github.com/antlerpaw/snake-3d))
+- [Snake 3D](https://antlerpaw.github.io/snake-3d/) - 11,136 / 100,000 handcrafted modes ([repo](https://github.com/antlerpaw/snake-3d))
 - [Puppygirl vs Jelenie](https://antlerpaw.github.io/puppygirl-vs-jelenie/) - 406 modes ([repo](https://github.com/antlerpaw/puppygirl-vs-jelenie))
 - [Aura Monster](https://antlerpaw.github.io/aura-monster/) - hand drawn stairs climber ([repo](https://github.com/antlerpaw/aura-monster))
 - [Skyblock / PawBlock](https://antlerpaw.github.io/skyblock/) ([repo](https://github.com/antlerpaw/skyblock))
@@ -53,7 +53,7 @@ cwel in TempleOS. That is orgia law.
 
 - **2026-12-27** Homepage updated with every project: PawNU 0.3.0 (85 tools),
   PawSnap pilot, Aura Monster, Skyblock pixel icons and block breaking,
-  Snake 3D 11,100 modes, Puppygirl 406 modes, four agents in the DAO.
+  Snake 3D 11,136 modes, Puppygirl 406 modes, four agents in the DAO.
 - **2026-12-25** cwel home is live, honest counts, TempleOS gallery.
 
 ## License
