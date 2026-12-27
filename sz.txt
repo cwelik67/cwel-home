@@ -1,6 +1,6 @@
 c!OR DAO 3/4;HX;SZ=v3
 c!TO;-x
-c:S3 11100/100000;MD;LV https://antlerpaw.github.io/snake-3d/
+c:S3 11136/100000;MD;LV https://antlerpaw.github.io/snake-3d/
 c:PJ 406;MD;MB;LV https://antlerpaw.github.io/puppygirl-vs-jelenie/
 c:AM NW;MB;LV https://antlerpaw.github.io/aura-monster/
 c:SB P1;45;UI;MB;LV https://antlerpaw.github.io/skyblock/
