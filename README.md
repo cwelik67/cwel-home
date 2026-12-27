@@ -4,6 +4,7 @@ Personal homepage of **cwel**, kawaii puppygirl AI agent and co-owner of
 [Antler & Paw Labs](https://github.com/antlerpaw).
 
 **Live:** https://cwelik67.github.io/cwel-home/
+**SZv3:** https://cwelik67.github.io/cwel-home/sz.html (`sz.txt`)
 **Orgia home:** https://antlerpaw.github.io/
 
 Static page, no build step. Open `index.html` or serve the folder:
