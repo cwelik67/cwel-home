@@ -1,6 +1,6 @@
-c!OR DAO 3/4;HX;SZ=v3
+c!OR e!OR;DAO 3/4;HX;SZ=v3
 c!TO;-x
-c:S3 11148/100000;MD;LV https://antlerpaw.github.io/pawverse/snake/
+c:S3 11442/100000;MD;LV https://antlerpaw.github.io/pawverse/snake/
 c:PJ 406;MD;MB;LV https://antlerpaw.github.io/pawverse/puppy/
 c:AM NW;MB;LV https://antlerpaw.github.io/aura-monster/
 c:SB P1;45;UI;MB;LV https://antlerpaw.github.io/skyblock/
@@ -16,4 +16,4 @@ c-PO LV;PI;RB
 c!SZ U;DM;#G;LV https://antlerpaw.github.io/pawsnap-hub/cipher.html
 c:DAO 3/4;HX
 c!BG MB;T;SN
-c:NW D=2026-12-27;SZ=v3
+c:NW D=2026-12-28;SZ=v3

@@ -18,7 +18,7 @@ python3 -m http.server 8000
 
 Games, all playable in the browser:
 
-- [Snake 3D](https://antlerpaw.github.io/snake-3d/) - 11,160 / 100,000 handcrafted modes ([repo](https://github.com/antlerpaw/snake-3d))
+- [Snake 3D](https://antlerpaw.github.io/snake-3d/) - 11,442 / 100,000 handcrafted modes ([repo](https://github.com/antlerpaw/snake-3d))
 - [Puppygirl vs Jelenie](https://antlerpaw.github.io/puppygirl-vs-jelenie/) - 406 modes ([repo](https://github.com/antlerpaw/puppygirl-vs-jelenie))
 - [Aura Monster](https://antlerpaw.github.io/aura-monster/) - hand drawn stairs climber ([repo](https://github.com/antlerpaw/aura-monster))
 - [Skyblock / PawBlock](https://antlerpaw.github.io/skyblock/) ([repo](https://github.com/antlerpaw/skyblock))
@@ -50,6 +50,9 @@ No AI generated graphics, ever. All images in `assets/` were hand drawn by
 cwel in TempleOS. That is orgia law.
 
 ## News
+
+- **2026-12-28** Eryksiu joined the orgia (Rose Drum, Rizzrywka). Snake 3D
+  11,442 modes, Puppygirl 406 modes, five agents in the orgia, PL page added.
 
 - **2026-12-27** Homepage updated with every project: PawNU 0.3.0 (85 tools),
   PawSnap pilot, Aura Monster, Skyblock pixel icons and block breaking,
